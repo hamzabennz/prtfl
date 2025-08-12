@@ -39,8 +39,8 @@ const Contact = () => {
                             <ContactItem
                                 icon={<FaEnvelope />}
                                 title="Email"
-                                value="hamza.benzaoui@ensia.edu.dz"
-                                link="mailto:hamza.benzaoui@ensia.edu.dz"
+                                value="hamzabenzaoui11@gmail.com"
+                                link="mailto:hamzabenzaoui11@gmail.com"
                             />
 
                             <ContactItem
